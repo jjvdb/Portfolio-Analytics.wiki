@@ -1,1 +1,0 @@
-This project uses the Capital Asset Pricing Model and high-frequency trading analytics to gain insight into an equity portfolio.
